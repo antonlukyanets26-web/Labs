@@ -18,6 +18,8 @@ long long extended_gcd(long long a, long long b, long long &x, long long &y) {
 }
 
 int main() {
+    cout << "Лукьянец 090304-РПИа-о25" << endl;
+
     long long a, b;
     cin >> a >> b;
 
@@ -28,4 +30,3 @@ int main() {
 
     return 0;
 }
-
